@@ -1,0 +1,11 @@
+﻿,precision,recall,f1-score,support
+Kesan-Umum_Positif,0.996,0.994,0.995,485
+Pengelolaan-Perkuliahan_Negatif,0.783,0.576,0.664,250
+Pengelolaan-Perkuliahan_Positif,0.783,0.817,0.8,542
+Penyampaian-Materi_Negatif,0.853,0.558,0.674,52
+Penyampaian-Materi_Positif,0.945,0.942,0.944,570
+Ucapan-dan-Doa_Positif,0.994,0.994,0.994,164
+micro avg,0.899,0.872,0.885,2063
+macro avg,0.892,0.813,0.845,2063
+weighted avg,0.896,0.872,0.881,2063
+samples avg,0.873,0.882,0.872,2063

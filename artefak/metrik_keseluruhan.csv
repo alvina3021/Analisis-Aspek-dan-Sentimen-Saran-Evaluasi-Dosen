@@ -1,0 +1,11 @@
+﻿,nilai
+accuracy (subset),0.8298
+precision micro,0.899
+recall micro,0.8715
+F1 micro,0.8851
+precision macro,0.8922
+recall macro,0.8135
+F1 macro,0.845
+hamming loss (pelengkap),0.0398
+F1 micro (uji tanpa teks kembar),0.7508
+F1 macro (uji tanpa teks kembar),0.7324

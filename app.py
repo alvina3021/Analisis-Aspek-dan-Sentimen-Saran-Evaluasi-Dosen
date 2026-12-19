@@ -28,8 +28,12 @@ st.set_page_config(page_title="Aspek dan Sentimen Saran EDOM", layout="wide")
 def muat_model():
     model = joblib.load(ARTEFAK / "model_svm_multilabel.joblib")
     mlb = joblib.load(ARTEFAK / "label_binarizer.joblib")
-    pp = PraProses(ARTEFAK / "konfigurasi_preprocessing.json")
-    return model, mlb, pp
+    return model, mlb
+
+
+@st.cache_resource(show_spinner="Memuat pengaturan pra-proses...")
+def muat_pra_proses():
+    return PraProses(ARTEFAK / "konfigurasi_preprocessing.json")
 
 
 @st.cache_data
@@ -154,13 +158,9 @@ def prediksi(teks, model, mlb, pp):
 # ------------------------------------------------------------------ tampilan utama
 st.title("Analisis Aspek dan Sentimen Saran Evaluasi Dosen")
 
-hilang = [n for n in WAJIB if not (ARTEFAK / n).exists()]
-if hilang:
-    st.error("Berkas model belum ada di folder `artefak/`: " + ", ".join(hilang))
-    st.info("Salin berkas hasil notebook Modeling ke folder `artefak/` (lihat README), lalu muat ulang halaman.")
-    st.stop()
-
-model, mlb, pp = muat_model()
+model_tersedia = all((ARTEFAK / nama).exists() for nama in WAJIB)
+model, mlb = muat_model() if model_tersedia else (None, None)
+pp = muat_pra_proses()
 if not pp.dari_berkas:
     st.warning("`konfigurasi_preprocessing.json` tidak ditemukan. Pra-proses memakai pengaturan bawaan. "
                "Pastikan sama dengan notebook preprocessing agar hasil konsisten.")
@@ -284,6 +284,10 @@ with tab0:
 
 # ------------------------------------------------------------------ tab 1 (Analisis komentar tunggal & batch)
 with tab1:
+    if not model_tersedia:
+        st.info("Fitur analisis prediksi dinonaktifkan karena dua berkas model tidak disertakan. "
+                "Ringkasan departemen, hasil evaluasi, dan informasi model tetap dapat dilihat.")
+
     st.subheader("Analisis Satu Komentar")
     contoh = {
         "Penjelasan jelas, tetapi tugas terlalu banyak": "Penjelasan dosen jelas dan mudah dipahami, tetapi tugasnya terlalu banyak.",
@@ -296,7 +300,7 @@ with tab1:
         awal = contoh.get(pilih, "")
         teks = st.text_area("Komentar mahasiswa", value=awal, height=150, max_chars=1000,
                             key=f"teks_{pilih}", placeholder="Tulis atau tempel komentar di sini...")
-        tombol = st.button("Analisis", type="primary")
+        tombol = st.button("Analisis", type="primary", disabled=not model_tersedia)
 
     with kanan:
         st.markdown("**Cara membaca hasil**")
@@ -360,7 +364,7 @@ with tab1:
             kandidat = [c for c in df_up.columns if any(k in c.lower() for k in ("saran", "komentar", "teks"))]
             default_idx = list(df_up.columns).index(kandidat[0]) if kandidat else 0
             kol_teks = st.selectbox("Pilih kolom yang berisi teks saran", df_up.columns.tolist(), index=default_idx)
-            if st.button("Proses Seluruh Komentar CSV"):
+            if st.button("Proses Seluruh Komentar CSV", disabled=not model_tersedia):
                 hasil_info = [pp.proses(t) for t in df_up[kol_teks].fillna("")]
                 layak_idx = [i for i, h in enumerate(hasil_info) if not h["tidak_informatif"] and h["teks_final"]]
                 label_baris = ["(tidak diprediksi / tidak informatif)"] * len(df_up)

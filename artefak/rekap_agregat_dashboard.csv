@@ -1,0 +1,2469 @@
+﻿periode,jurusan,prodi,kode_dosen,aspek,sentimen,jumlah
+2025 Ganjil,Sistem Informasi,MSI,AP1,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,MSI,AP1,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,MSI,AP1,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,MSI,FU,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,HA,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,HA,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,HP,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,HP,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,HP,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,IA2,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,MSI,IA2,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,MSI,IA2,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,MSI,IA2,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,MSI,MCS,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,MCS,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,MCS,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,WFM,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,WFM,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,MSI,WFM,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,WFM,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,MSI,WSW,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,MSI,WSW,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,MSI,WSW,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,ADH,Kesan Umum,Positif,10
+2025 Ganjil,Sistem Informasi,PTI,ADH,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,ADH,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,ADH,Penyampaian Materi,Positif,12
+2025 Ganjil,Sistem Informasi,PTI,AP2,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,AP2,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,PTI,AP2,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,PTI,AP2,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,AP2,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,AR2,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,PTI,AR2,Pengelolaan Perkuliahan,Negatif,10
+2025 Ganjil,Sistem Informasi,PTI,AR2,Pengelolaan Perkuliahan,Positif,17
+2025 Ganjil,Sistem Informasi,PTI,AR2,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,AR2,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,AS2,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,AS2,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,AS2,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,AS2,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,ASB,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,ASB,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,ASB,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,ASB,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,ASH,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,ASH,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,ASH,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,ASH,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,ASH,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,AW1,Kesan Umum,Positif,7
+2025 Ganjil,Sistem Informasi,PTI,AW1,Pengelolaan Perkuliahan,Negatif,8
+2025 Ganjil,Sistem Informasi,PTI,AW1,Pengelolaan Perkuliahan,Positif,13
+2025 Ganjil,Sistem Informasi,PTI,AW1,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,AW1,Penyampaian Materi,Positif,13
+2025 Ganjil,Sistem Informasi,PTI,AWW,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,AWW,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,AWW,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,DCAN,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,DCAN,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,DWB,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,DWB,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,DWB,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,ES4,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,ES4,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,ES4,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,ES4,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,ES4,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,FA,Kesan Umum,Positif,8
+2025 Ganjil,Sistem Informasi,PTI,FA,Pengelolaan Perkuliahan,Negatif,15
+2025 Ganjil,Sistem Informasi,PTI,FA,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Sistem Informasi,PTI,FA,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,FA,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,FA,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,FAS1,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,PTI,FAS1,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,FAS1,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,FAS1,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,FAS1,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,GFA,Kesan Umum,Positif,13
+2025 Ganjil,Sistem Informasi,PTI,GFA,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,PTI,GFA,Pengelolaan Perkuliahan,Positif,13
+2025 Ganjil,Sistem Informasi,PTI,GFA,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,GFA,Penyampaian Materi,Positif,17
+2025 Ganjil,Sistem Informasi,PTI,GFA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,HSD,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,HSD,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,PTI,HSD,Pengelolaan Perkuliahan,Positif,13
+2025 Ganjil,Sistem Informasi,PTI,HSD,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,HSD,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,K,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,K,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,K,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,PTI,K,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,KR,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,KR,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,KR,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,KR,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,KR,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,LF,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,LF,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,LF,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,LSW,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,PTI,LSW,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,LSW,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,LSW,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,MAA,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,MAA,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,MAA,Pengelolaan Perkuliahan,Positif,8
+2025 Ganjil,Sistem Informasi,PTI,MAA,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,MD2,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,MD2,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,PTI,MD2,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,PTI,MD2,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,PTI,MTM,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,MTM,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,PTI,MTM,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,MTM,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,MTM,Penyampaian Materi,Positif,7
+2025 Ganjil,Sistem Informasi,PTI,NH,Kesan Umum,Positif,9
+2025 Ganjil,Sistem Informasi,PTI,NH,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,NH,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,PTI,NH,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,NH,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,PTI,NH,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,OP,Kesan Umum,Positif,13
+2025 Ganjil,Sistem Informasi,PTI,OP,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,PTI,OP,Pengelolaan Perkuliahan,Positif,12
+2025 Ganjil,Sistem Informasi,PTI,OP,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,OP,Penyampaian Materi,Positif,7
+2025 Ganjil,Sistem Informasi,PTI,OP,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,PTI,PZ,Kesan Umum,Positif,18
+2025 Ganjil,Sistem Informasi,PTI,PZ,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,PZ,Pengelolaan Perkuliahan,Positif,10
+2025 Ganjil,Sistem Informasi,PTI,PZ,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,PZ,Penyampaian Materi,Positif,13
+2025 Ganjil,Sistem Informasi,PTI,PZ,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,RAS2,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,RAS2,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,PTI,RAS2,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,RAS2,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,RIA,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,PTI,RIA,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,RIA,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,PTI,RP,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,RP,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,RP,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,RRMP,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,RRMP,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,RRMP,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Sistem Informasi,PTI,SAW,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,PTI,SAW,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,SAW,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,PTI,SAW,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,SAW,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,SHW1,Kesan Umum,Positif,17
+2025 Ganjil,Sistem Informasi,PTI,SHW1,Pengelolaan Perkuliahan,Negatif,7
+2025 Ganjil,Sistem Informasi,PTI,SHW1,Pengelolaan Perkuliahan,Positif,14
+2025 Ganjil,Sistem Informasi,PTI,SHW1,Penyampaian Materi,Positif,14
+2025 Ganjil,Sistem Informasi,PTI,SHW1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,TA,Kesan Umum,Positif,17
+2025 Ganjil,Sistem Informasi,PTI,TA,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,PTI,TA,Pengelolaan Perkuliahan,Positif,12
+2025 Ganjil,Sistem Informasi,PTI,TA,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,PTI,TA,Penyampaian Materi,Positif,15
+2025 Ganjil,Sistem Informasi,PTI,TA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,PTI,UH,Kesan Umum,Positif,16
+2025 Ganjil,Sistem Informasi,PTI,UH,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Sistem Informasi,PTI,UH,Pengelolaan Perkuliahan,Positif,24
+2025 Ganjil,Sistem Informasi,PTI,UH,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,PTI,UH,Penyampaian Materi,Positif,19
+2025 Ganjil,Sistem Informasi,PTI,UH,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,PTI,WSW,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,PTI,WSW,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,PTI,WSW,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Sistem Informasi,PTI,WSW,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AA1,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,AA1,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,SI,AA1,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,AA1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,AA2,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,SI,AA2,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,SI,AA2,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AAH,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AAH,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,AAH,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,SI,AAH,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,AGH,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,SI,AGH,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,AGH,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,SI,AGH,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,AGH,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AGH,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AHB,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,SI,AHB,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,AHB,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AHB,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AHB,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,ANR,Kesan Umum,Positif,13
+2025 Ganjil,Sistem Informasi,SI,ANR,Pengelolaan Perkuliahan,Negatif,8
+2025 Ganjil,Sistem Informasi,SI,ANR,Pengelolaan Perkuliahan,Positif,12
+2025 Ganjil,Sistem Informasi,SI,ANR,Penyampaian Materi,Positif,10
+2025 Ganjil,Sistem Informasi,SI,ANR,Ucapan dan Doa,Positif,5
+2025 Ganjil,Sistem Informasi,SI,AP1,Kesan Umum,Positif,12
+2025 Ganjil,Sistem Informasi,SI,AP1,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,SI,AP1,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,AP1,Penyampaian Materi,Positif,14
+2025 Ganjil,Sistem Informasi,SI,AP1,Ucapan dan Doa,Positif,7
+2025 Ganjil,Sistem Informasi,SI,APN,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,APN,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,SI,APN,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,APN,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,APN,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AR2,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AR2,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,SI,AR2,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,SI,AR2,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,AR2,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AR2,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,ARA,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,ARA,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,SI,ARA,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,SI,ARA,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,ARA,Ucapan dan Doa,Positif,5
+2025 Ganjil,Sistem Informasi,SI,ARP,Kesan Umum,Positif,23
+2025 Ganjil,Sistem Informasi,SI,ARP,Pengelolaan Perkuliahan,Negatif,10
+2025 Ganjil,Sistem Informasi,SI,ARP,Pengelolaan Perkuliahan,Positif,19
+2025 Ganjil,Sistem Informasi,SI,ARP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,ARP,Penyampaian Materi,Positif,18
+2025 Ganjil,Sistem Informasi,SI,ARP,Ucapan dan Doa,Positif,6
+2025 Ganjil,Sistem Informasi,SI,AS1,Kesan Umum,Positif,14
+2025 Ganjil,Sistem Informasi,SI,AS1,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,SI,AS1,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,SI,AS1,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,SI,AS2,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,AS2,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,AS2,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,SI,AS2,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,AW1,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,AW1,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,SI,AWW,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,SI,AWW,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,AWW,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,SI,AWW,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,BP,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,BP,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,BP,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,SI,BP,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,BSP,Kesan Umum,Positif,17
+2025 Ganjil,Sistem Informasi,SI,BSP,Pengelolaan Perkuliahan,Negatif,7
+2025 Ganjil,Sistem Informasi,SI,BSP,Pengelolaan Perkuliahan,Positif,17
+2025 Ganjil,Sistem Informasi,SI,BSP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,BSP,Penyampaian Materi,Positif,14
+2025 Ganjil,Sistem Informasi,SI,BSP,Ucapan dan Doa,Positif,9
+2025 Ganjil,Sistem Informasi,SI,DCAN,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,DCAN,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,SI,DCAN,Pengelolaan Perkuliahan,Positif,10
+2025 Ganjil,Sistem Informasi,SI,DCAN,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,DCAN,Penyampaian Materi,Positif,10
+2025 Ganjil,Sistem Informasi,SI,DCAN,Ucapan dan Doa,Positif,9
+2025 Ganjil,Sistem Informasi,SI,DK,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,DK,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,SI,DK,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,SI,DK,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,SI,DP1,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,SI,DP1,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,SI,DP1,Pengelolaan Perkuliahan,Positif,11
+2025 Ganjil,Sistem Informasi,SI,DP1,Penyampaian Materi,Positif,11
+2025 Ganjil,Sistem Informasi,SI,DP1,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,DPRM,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,DS,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,DS,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,DS,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,DS,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,DS,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,ESP,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,ESP,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,ESP,Pengelolaan Perkuliahan,Positif,11
+2025 Ganjil,Sistem Informasi,SI,ESP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,ESP,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,SI,ESP,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,FAB,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,FAB,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,FAB,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,SI,FAB,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,SI,FAB,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,FP,Kesan Umum,Positif,9
+2025 Ganjil,Sistem Informasi,SI,FP,Pengelolaan Perkuliahan,Negatif,5
+2025 Ganjil,Sistem Informasi,SI,FP,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,FP,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,FP,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,HA,Kesan Umum,Positif,13
+2025 Ganjil,Sistem Informasi,SI,HA,Pengelolaan Perkuliahan,Negatif,16
+2025 Ganjil,Sistem Informasi,SI,HA,Pengelolaan Perkuliahan,Positif,24
+2025 Ganjil,Sistem Informasi,SI,HA,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,HA,Penyampaian Materi,Positif,7
+2025 Ganjil,Sistem Informasi,SI,HA,Ucapan dan Doa,Positif,6
+2025 Ganjil,Sistem Informasi,SI,HF,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,HF,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,HF,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,HF,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,HHHS,Kesan Umum,Positif,7
+2025 Ganjil,Sistem Informasi,SI,HHHS,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,HHHS,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,SI,HHHS,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,HHHS,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,HSD,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,HSD,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,HSD,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,HSD,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,HSD,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,HT,Kesan Umum,Positif,8
+2025 Ganjil,Sistem Informasi,SI,HT,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,HT,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,SI,HT,Penyampaian Materi,Positif,8
+2025 Ganjil,Sistem Informasi,SI,HT,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,I,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,I,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,I,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,IA1,Kesan Umum,Positif,7
+2025 Ganjil,Sistem Informasi,SI,IA1,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,SI,IA1,Pengelolaan Perkuliahan,Positif,15
+2025 Ganjil,Sistem Informasi,SI,IA1,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,SI,IA1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,IA2,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,SI,IA2,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,SI,IA2,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,SI,IA2,Penyampaian Materi,Positif,7
+2025 Ganjil,Sistem Informasi,SI,IA2,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,SI,INS,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,INS,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,SI,INS,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,INS,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,KA,Kesan Umum,Positif,8
+2025 Ganjil,Sistem Informasi,SI,KA,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,SI,KA,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,SI,KA,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,KA,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,SI,KA,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,LF,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,LF,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,LF,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,SI,LF,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,LM,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,LM,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,SI,LM,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,LM,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,MA2,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,MA2,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,MA2,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,SI,MA2,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,MAA,Kesan Umum,Positif,19
+2025 Ganjil,Sistem Informasi,SI,MAA,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,MAA,Pengelolaan Perkuliahan,Positif,15
+2025 Ganjil,Sistem Informasi,SI,MAA,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,MAA,Penyampaian Materi,Positif,9
+2025 Ganjil,Sistem Informasi,SI,MAA,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,MAF,Kesan Umum,Positif,9
+2025 Ganjil,Sistem Informasi,SI,MAF,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,MAF,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,SI,MAF,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,MAF,Penyampaian Materi,Positif,7
+2025 Ganjil,Sistem Informasi,SI,MAF,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,MCS,Kesan Umum,Positif,16
+2025 Ganjil,Sistem Informasi,SI,MCS,Pengelolaan Perkuliahan,Negatif,9
+2025 Ganjil,Sistem Informasi,SI,MCS,Pengelolaan Perkuliahan,Positif,12
+2025 Ganjil,Sistem Informasi,SI,MCS,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,MCS,Penyampaian Materi,Positif,11
+2025 Ganjil,Sistem Informasi,SI,MCS,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,MR,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,MR,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,MR,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,MR,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,MR,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,MSRB2,Kesan Umum,Positif,13
+2025 Ganjil,Sistem Informasi,SI,MSRB2,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,SI,MSRB2,Pengelolaan Perkuliahan,Positif,14
+2025 Ganjil,Sistem Informasi,SI,MSRB2,Penyampaian Materi,Positif,19
+2025 Ganjil,Sistem Informasi,SI,MSRB2,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,NH,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,NH,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,NH,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,SI,NH,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,NH,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,SI,NHW,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,SI,NHW,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Sistem Informasi,SI,NHW,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,SI,NHW,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,NHW,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,SI,NHW,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,NS,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,NS,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,NS,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,SI,NS,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,NS,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,NYS,Kesan Umum,Positif,11
+2025 Ganjil,Sistem Informasi,SI,NYS,Pengelolaan Perkuliahan,Positif,16
+2025 Ganjil,Sistem Informasi,SI,NYS,Penyampaian Materi,Positif,16
+2025 Ganjil,Sistem Informasi,SI,NYS,Ucapan dan Doa,Positif,6
+2025 Ganjil,Sistem Informasi,SI,OP,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,OP,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,OP,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,SI,OP,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,SI,OP,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,PHT,Kesan Umum,Positif,9
+2025 Ganjil,Sistem Informasi,SI,PHT,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,PHT,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,SI,PHT,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,PHT,Penyampaian Materi,Positif,8
+2025 Ganjil,Sistem Informasi,SI,PHT,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,PPA,Kesan Umum,Positif,7
+2025 Ganjil,Sistem Informasi,SI,PPA,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,PPA,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,SI,PPA,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,PPA,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,PPA,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,PZ,Kesan Umum,Positif,8
+2025 Ganjil,Sistem Informasi,SI,PZ,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,SI,PZ,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,SI,PZ,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,SI,RRMP,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,SI,RRMP,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,RRMP,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,SI,RRMP,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,RRMP,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,RSP,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,RSP,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,SI,RSP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,RSP,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,RSP,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,RSS,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,SI,RSS,Pengelolaan Perkuliahan,Negatif,7
+2025 Ganjil,Sistem Informasi,SI,RSS,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Sistem Informasi,SI,RSS,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,RSS,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,SI,RSS,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,SI,S,Kesan Umum,Positif,16
+2025 Ganjil,Sistem Informasi,SI,S,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,SI,S,Pengelolaan Perkuliahan,Positif,28
+2025 Ganjil,Sistem Informasi,SI,S,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,S,Penyampaian Materi,Positif,15
+2025 Ganjil,Sistem Informasi,SI,S,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,SI,SA1,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,SI,SA1,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,SI,SA1,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,SA1,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,SI,SA1,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,SAW,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,SI,SAW,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,SAW,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,SI,SAW,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,SEA,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,SI,SEA,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,SI,SEA,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,SI,SHW1,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,SI,SHW1,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,SI,SHW1,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,SI,SHW1,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,SHW1,Penyampaian Materi,Positif,8
+2025 Ganjil,Sistem Informasi,SI,SHW1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,T,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,T,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,T,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,SI,TA,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,TA,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,TA,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,SI,TA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,SI,TNF,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,TNF,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,TNF,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,SI,TSP,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,SI,TSP,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,TSP,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,TSP,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,SI,WFM,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,WFM,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,WFM,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,WFM,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,SI,WP,Kesan Umum,Positif,22
+2025 Ganjil,Sistem Informasi,SI,WP,Pengelolaan Perkuliahan,Negatif,8
+2025 Ganjil,Sistem Informasi,SI,WP,Pengelolaan Perkuliahan,Positif,16
+2025 Ganjil,Sistem Informasi,SI,WP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,WP,Penyampaian Materi,Positif,16
+2025 Ganjil,Sistem Informasi,SI,WP,Ucapan dan Doa,Positif,6
+2025 Ganjil,Sistem Informasi,SI,WSW,Kesan Umum,Positif,12
+2025 Ganjil,Sistem Informasi,SI,WSW,Pengelolaan Perkuliahan,Negatif,5
+2025 Ganjil,Sistem Informasi,SI,WSW,Pengelolaan Perkuliahan,Positif,18
+2025 Ganjil,Sistem Informasi,SI,WSW,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,SI,WSW,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,SI,WSW,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,WY,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,SI,WY,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,WY,Pengelolaan Perkuliahan,Positif,10
+2025 Ganjil,Sistem Informasi,SI,WY,Penyampaian Materi,Positif,8
+2025 Ganjil,Sistem Informasi,SI,WY,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,SI,YAS,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,SI,YAS,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,SI,YAS,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,SI,YAS,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,SI,YAS,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,TI,AAS,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,AAS,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,TI,AK,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,AK,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,AK,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,AR1,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,TI,AR1,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,TI,AR1,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,TI,AR2,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,TI,AR2,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,TI,AR2,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,AR2,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,AR2,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,AS1,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,TI,AS1,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,TI,AS1,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,AS1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,TI,AS2,Kesan Umum,Positif,7
+2025 Ganjil,Sistem Informasi,TI,AS2,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,TI,AS2,Pengelolaan Perkuliahan,Positif,8
+2025 Ganjil,Sistem Informasi,TI,AS2,Penyampaian Materi,Positif,12
+2025 Ganjil,Sistem Informasi,TI,AS2,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,TI,ASB,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,ASB,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,AW1,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,AW1,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,AW1,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,TI,AW1,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,AWW,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,AWW,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,AWW,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,AWW,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,BDS,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,TI,BDS,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,BDS,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,BR,Kesan Umum,Positif,30
+2025 Ganjil,Sistem Informasi,TI,BR,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Sistem Informasi,TI,BR,Pengelolaan Perkuliahan,Positif,25
+2025 Ganjil,Sistem Informasi,TI,BR,Penyampaian Materi,Negatif,3
+2025 Ganjil,Sistem Informasi,TI,BR,Penyampaian Materi,Positif,21
+2025 Ganjil,Sistem Informasi,TI,BR,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,TI,BS,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,BS,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,BTH,Kesan Umum,Positif,17
+2025 Ganjil,Sistem Informasi,TI,BTH,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,TI,BTH,Pengelolaan Perkuliahan,Positif,12
+2025 Ganjil,Sistem Informasi,TI,BTH,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,BTH,Penyampaian Materi,Positif,21
+2025 Ganjil,Sistem Informasi,TI,BTH,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,TI,DCAN,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,DCAN,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,DCAN,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,DER,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,TI,DER,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,DER,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,TI,DER,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,DER,Penyampaian Materi,Positif,15
+2025 Ganjil,Sistem Informasi,TI,DER,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,TI,DKR,Kesan Umum,Positif,10
+2025 Ganjil,Sistem Informasi,TI,DKR,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,DKR,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,TI,DKR,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,DKR,Penyampaian Materi,Positif,8
+2025 Ganjil,Sistem Informasi,TI,DP1,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,TI,DP1,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,DP1,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,TI,DP1,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,TI,DP1,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,TI,DPRM,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,TI,DPRM,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,DPRM,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,TI,DPRM,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,DPRM,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,DPRM,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,DS,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,TI,DS,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,DS,Penyampaian Materi,Positif,8
+2025 Ganjil,Sistem Informasi,TI,DWB,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,TI,DWB,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,TI,DWB,Pengelolaan Perkuliahan,Positif,12
+2025 Ganjil,Sistem Informasi,TI,DWB,Penyampaian Materi,Negatif,5
+2025 Ganjil,Sistem Informasi,TI,DWB,Penyampaian Materi,Positif,16
+2025 Ganjil,Sistem Informasi,TI,DWB,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,TI,ES1,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,TI,ES1,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,TI,ES1,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,ES1,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,ES3,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,TI,ES3,Penyampaian Materi,Positif,7
+2025 Ganjil,Sistem Informasi,TI,ES4,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,TI,ES4,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,ES4,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,TI,ES4,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,FAH,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,TI,FAZN,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,TI,FAZN,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,FAZN,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,FAZN,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,TI,FR,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,TI,FR,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,FR,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,FR,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,FR,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,GFA,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,GFA,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,HAB,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,TI,HAB,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,HF,Kesan Umum,Positif,7
+2025 Ganjil,Sistem Informasi,TI,HF,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Sistem Informasi,TI,HF,Pengelolaan Perkuliahan,Positif,8
+2025 Ganjil,Sistem Informasi,TI,HF,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,HF,Penyampaian Materi,Positif,16
+2025 Ganjil,Sistem Informasi,TI,HF,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,TI,HN,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,HN,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,HN,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,TI,HN,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,HN,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,TI,HSD,Kesan Umum,Positif,5
+2025 Ganjil,Sistem Informasi,TI,HSD,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,HSD,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,TI,HSD,Penyampaian Materi,Negatif,3
+2025 Ganjil,Sistem Informasi,TI,HSD,Penyampaian Materi,Positif,7
+2025 Ganjil,Sistem Informasi,TI,HSD,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,IA1,Kesan Umum,Positif,13
+2025 Ganjil,Sistem Informasi,TI,IA1,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,TI,IA1,Pengelolaan Perkuliahan,Positif,14
+2025 Ganjil,Sistem Informasi,TI,IA1,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,IA1,Penyampaian Materi,Positif,22
+2025 Ganjil,Sistem Informasi,TI,IA1,Ucapan dan Doa,Positif,4
+2025 Ganjil,Sistem Informasi,TI,INS,Kesan Umum,Positif,6
+2025 Ganjil,Sistem Informasi,TI,INS,Pengelolaan Perkuliahan,Negatif,8
+2025 Ganjil,Sistem Informasi,TI,INS,Pengelolaan Perkuliahan,Positif,10
+2025 Ganjil,Sistem Informasi,TI,INS,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,INS,Penyampaian Materi,Positif,10
+2025 Ganjil,Sistem Informasi,TI,JA,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,JA,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,JA,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,JA,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,KA,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,TI,KA,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,TI,KA,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,KA,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,KA,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,TI,KR,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,TI,KR,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,KR,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,TI,KR,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,KR,Penyampaian Materi,Positif,8
+2025 Ganjil,Sistem Informasi,TI,KR,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,TI,M,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,M,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,M,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Sistem Informasi,TI,M,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,M,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,MAA,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,MAA,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,TI,MAF,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,MAF,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,MAF,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,MAR,Kesan Umum,Positif,9
+2025 Ganjil,Sistem Informasi,TI,MAR,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,TI,MAR,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Sistem Informasi,TI,MAR,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,TI,MAR,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,MCS,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,TI,MCS,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,MCS,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Sistem Informasi,TI,MCS,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,MCS,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,MD2,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,MD2,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,TI,MD2,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,MD2,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,MD2,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,TI,MD2,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,MDP,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,TI,MDP,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,MDP,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Sistem Informasi,TI,MDP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,MDP,Penyampaian Materi,Positif,5
+2025 Ganjil,Sistem Informasi,TI,NH,Kesan Umum,Positif,8
+2025 Ganjil,Sistem Informasi,TI,NH,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Sistem Informasi,TI,NH,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,NH,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,NH,Penyampaian Materi,Positif,10
+2025 Ganjil,Sistem Informasi,TI,NH,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,TI,NHS,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,NHS,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,NHS,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,TI,NHW,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,TI,NHW,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,NHW,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,NHW,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,NHW,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,NYS,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,NYS,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,NYS,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,TI,NYS,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,TI,OP,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,TI,OP,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,OP,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,OP,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,PKW,Kesan Umum,Positif,7
+2025 Ganjil,Sistem Informasi,TI,PKW,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,PKW,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,PKW,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,TI,PPA,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,PPA,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,PPA,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,TI,PPA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,PS,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,PS,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,PS,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,TI,PS,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,TI,RAS1,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,RSP,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,TI,RSP,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,RSP,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,RSP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,RSP,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,RSP,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,RSS,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,TI,RSS,Pengelolaan Perkuliahan,Negatif,5
+2025 Ganjil,Sistem Informasi,TI,RSS,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Sistem Informasi,TI,RSS,Penyampaian Materi,Negatif,4
+2025 Ganjil,Sistem Informasi,TI,RSS,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,TI,S,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,S,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,S,Penyampaian Materi,Positif,3
+2025 Ganjil,Sistem Informasi,TI,SA2,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,TI,SA2,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,SA2,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,TI,SAW,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,TI,SAW,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,SAW,Penyampaian Materi,Positif,2
+2025 Ganjil,Sistem Informasi,TI,SAW,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,TI,SHW1,Kesan Umum,Positif,4
+2025 Ganjil,Sistem Informasi,TI,SHW1,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,SHW1,Penyampaian Materi,Positif,1
+2025 Ganjil,Sistem Informasi,TI,SHW1,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,SHW2,Kesan Umum,Positif,1
+2025 Ganjil,Sistem Informasi,TI,SHW2,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,T,Kesan Umum,Positif,10
+2025 Ganjil,Sistem Informasi,TI,T,Pengelolaan Perkuliahan,Negatif,12
+2025 Ganjil,Sistem Informasi,TI,T,Pengelolaan Perkuliahan,Positif,24
+2025 Ganjil,Sistem Informasi,TI,T,Penyampaian Materi,Negatif,3
+2025 Ganjil,Sistem Informasi,TI,T,Penyampaian Materi,Positif,18
+2025 Ganjil,Sistem Informasi,TI,T,Ucapan dan Doa,Positif,3
+2025 Ganjil,Sistem Informasi,TI,TNF,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,TNF,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,TSP,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,TSP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,TSP,Ucapan dan Doa,Positif,2
+2025 Ganjil,Sistem Informasi,TI,UH,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,UH,Pengelolaan Perkuliahan,Negatif,7
+2025 Ganjil,Sistem Informasi,TI,UH,Pengelolaan Perkuliahan,Positif,11
+2025 Ganjil,Sistem Informasi,TI,UH,Penyampaian Materi,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,UH,Penyampaian Materi,Positif,6
+2025 Ganjil,Sistem Informasi,TI,UH,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,WK,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,WK,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Sistem Informasi,TI,WK,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Sistem Informasi,TI,WK,Penyampaian Materi,Negatif,2
+2025 Ganjil,Sistem Informasi,TI,WK,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,WP,Kesan Umum,Positif,2
+2025 Ganjil,Sistem Informasi,TI,WP,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,WP,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,WP,Penyampaian Materi,Positif,4
+2025 Ganjil,Sistem Informasi,TI,WP,Ucapan dan Doa,Positif,1
+2025 Ganjil,Sistem Informasi,TI,WY,Kesan Umum,Positif,3
+2025 Ganjil,Sistem Informasi,TI,WY,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Sistem Informasi,TI,WY,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Sistem Informasi,TI,WY,Penyampaian Materi,Positif,7
+2025 Ganjil,Sistem Informasi,TI,WY,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,DILKOM,AAS,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,AAS,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Teknik Informatika,DILKOM,AAS,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,DILKOM,AB,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,DILKOM,AB,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,DILKOM,CD,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,DILKOM,CD,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,DILKOM,CD,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,DILKOM,EFAB,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,DILKOM,EFAB,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,ENY,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,ENY,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,DILKOM,FU,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,FU,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,DILKOM,HN,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,DILKOM,HN,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,LM,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,LM,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,DILKOM,SRA,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,DILKOM,SRA,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,TAK,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,TAK,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,DILKOM,TAK,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,DILKOM,WFM,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,DILKOM,WFM,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,MILKOM,AA1,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,AA1,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,MILKOM,AA1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,AB,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,AB,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,AB,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,BP,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,BP,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,CD,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,CD,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,CD,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,EFAB,Kesan Umum,Positif,11
+2025 Ganjil,Teknik Informatika,MILKOM,EFAB,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,MILKOM,EFAB,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Teknik Informatika,MILKOM,EFAB,Penyampaian Materi,Positif,9
+2025 Ganjil,Teknik Informatika,MILKOM,EFAB,Ucapan dan Doa,Positif,4
+2025 Ganjil,Teknik Informatika,MILKOM,ESP,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,ESP,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,FU,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,FU,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,FU,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,FU,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,HT,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,MILKOM,HT,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,LM,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,LM,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,SRA,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,SRA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,TAK,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,TAK,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,TAK,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,TNF,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,WFM,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,WFM,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,WFM,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,WFM,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,MILKOM,WY,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,MILKOM,WY,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,AA1,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,AA1,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Teknik Informatika,TIF,AA1,Pengelolaan Perkuliahan,Positif,13
+2025 Ganjil,Teknik Informatika,TIF,AA1,Penyampaian Materi,Positif,8
+2025 Ganjil,Teknik Informatika,TIF,AAS,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,AAS,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TIF,AAS,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,AAS,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,AAS,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,AAS,Ucapan dan Doa,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,AB,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,AB,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,AB,Penyampaian Materi,Positif,9
+2025 Ganjil,Teknik Informatika,TIF,AHB,Kesan Umum,Positif,12
+2025 Ganjil,Teknik Informatika,TIF,AHB,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TIF,AHB,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,AHB,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,AHB,Penyampaian Materi,Positif,11
+2025 Ganjil,Teknik Informatika,TIF,AHB,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,AK,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,AK,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,AK,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,AK,Penyampaian Materi,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,APK,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,APK,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,APK,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Teknik Informatika,TIF,APK,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,APK,Penyampaian Materi,Positif,18
+2025 Ganjil,Teknik Informatika,TIF,APK,Ucapan dan Doa,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,AR1,Kesan Umum,Positif,13
+2025 Ganjil,Teknik Informatika,TIF,AR1,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Teknik Informatika,TIF,AR1,Pengelolaan Perkuliahan,Positif,20
+2025 Ganjil,Teknik Informatika,TIF,AR1,Penyampaian Materi,Negatif,4
+2025 Ganjil,Teknik Informatika,TIF,AR1,Penyampaian Materi,Positif,13
+2025 Ganjil,Teknik Informatika,TIF,AR1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,ARA,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,ARA,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,AW2,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,AW2,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,AW2,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,AW2,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,AWW,Kesan Umum,Positif,12
+2025 Ganjil,Teknik Informatika,TIF,AWW,Pengelolaan Perkuliahan,Negatif,10
+2025 Ganjil,Teknik Informatika,TIF,AWW,Pengelolaan Perkuliahan,Positif,11
+2025 Ganjil,Teknik Informatika,TIF,AWW,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,AWW,Penyampaian Materi,Positif,14
+2025 Ganjil,Teknik Informatika,TIF,BDS,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,BHP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,BP,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,BP,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TIF,BP,Pengelolaan Perkuliahan,Positif,15
+2025 Ganjil,Teknik Informatika,TIF,BP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,BP,Penyampaian Materi,Positif,11
+2025 Ganjil,Teknik Informatika,TIF,CD,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,CD,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TIF,CD,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,CD,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,CD,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,DK,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,DK,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,DK,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,DK,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,DK,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,DP2,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,DP2,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,DPK,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,DPK,Pengelolaan Perkuliahan,Negatif,15
+2025 Ganjil,Teknik Informatika,TIF,DPK,Pengelolaan Perkuliahan,Positif,32
+2025 Ganjil,Teknik Informatika,TIF,DPK,Penyampaian Materi,Negatif,5
+2025 Ganjil,Teknik Informatika,TIF,DPK,Penyampaian Materi,Positif,18
+2025 Ganjil,Teknik Informatika,TIF,DPK,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,EFAB,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,EFAB,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TIF,EFAB,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,EFAB,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,EFAB,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,EFAB,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,ENY,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,ENY,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TIF,ENY,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,ENY,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,ENY,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,ES1,Kesan Umum,Positif,10
+2025 Ganjil,Teknik Informatika,TIF,ES1,Pengelolaan Perkuliahan,Negatif,10
+2025 Ganjil,Teknik Informatika,TIF,ES1,Pengelolaan Perkuliahan,Positif,19
+2025 Ganjil,Teknik Informatika,TIF,ES1,Penyampaian Materi,Positif,16
+2025 Ganjil,Teknik Informatika,TIF,ESP,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,ESP,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,ESP,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,ESP,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,FAB,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,FAB,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,FAB,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,FAB,Penyampaian Materi,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,FAH,Kesan Umum,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,FAH,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,FAH,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,FAH,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,FAH,Penyampaian Materi,Positif,10
+2025 Ganjil,Teknik Informatika,TIF,FAH,Ucapan dan Doa,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,HN,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,HN,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TIF,HN,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,HN,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,HN,Penyampaian Materi,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,HT,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,HT,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,HT,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,HT,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,HT,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,HT,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,I,Kesan Umum,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,I,Pengelolaan Perkuliahan,Negatif,8
+2025 Ganjil,Teknik Informatika,TIF,I,Pengelolaan Perkuliahan,Positif,14
+2025 Ganjil,Teknik Informatika,TIF,I,Penyampaian Materi,Negatif,3
+2025 Ganjil,Teknik Informatika,TIF,I,Penyampaian Materi,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,I,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,INS,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,INS,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,INS,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,INS,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,INS,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,ISEM,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,JA,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,JA,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,JA,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Teknik Informatika,TIF,JA,Penyampaian Materi,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,KA,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,KA,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TIF,KA,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,KA,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,KR,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,KR,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TIF,KR,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,KR,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,KR,Penyampaian Materi,Positif,12
+2025 Ganjil,Teknik Informatika,TIF,KR,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,LF,Kesan Umum,Positif,12
+2025 Ganjil,Teknik Informatika,TIF,LF,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,LF,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Teknik Informatika,TIF,LF,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,LF,Penyampaian Materi,Positif,11
+2025 Ganjil,Teknik Informatika,TIF,LM,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,LM,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,LM,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,M,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,M,Pengelolaan Perkuliahan,Negatif,25
+2025 Ganjil,Teknik Informatika,TIF,M,Pengelolaan Perkuliahan,Positif,30
+2025 Ganjil,Teknik Informatika,TIF,M,Penyampaian Materi,Negatif,3
+2025 Ganjil,Teknik Informatika,TIF,M,Penyampaian Materi,Positif,24
+2025 Ganjil,Teknik Informatika,TIF,MAR,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,MAR,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TIF,MAR,Pengelolaan Perkuliahan,Positif,10
+2025 Ganjil,Teknik Informatika,TIF,MAR,Penyampaian Materi,Positif,9
+2025 Ganjil,Teknik Informatika,TIF,MD2,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,MD2,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,MD2,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,MD2,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,MD2,Penyampaian Materi,Positif,8
+2025 Ganjil,Teknik Informatika,TIF,MD2,Ucapan dan Doa,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,MIS,Kesan Umum,Positif,8
+2025 Ganjil,Teknik Informatika,TIF,MIS,Pengelolaan Perkuliahan,Negatif,7
+2025 Ganjil,Teknik Informatika,TIF,MIS,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,MIS,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,MTA,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,MTA,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,MTA,Pengelolaan Perkuliahan,Positif,11
+2025 Ganjil,Teknik Informatika,TIF,MTA,Penyampaian Materi,Positif,11
+2025 Ganjil,Teknik Informatika,TIF,MTA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,NAF,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,NAF,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,NAF,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,NJ,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,NJ,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,NJ,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,NS,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,NS,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TIF,NS,Pengelolaan Perkuliahan,Positif,20
+2025 Ganjil,Teknik Informatika,TIF,NS,Penyampaian Materi,Negatif,3
+2025 Ganjil,Teknik Informatika,TIF,NS,Penyampaian Materi,Positif,8
+2025 Ganjil,Teknik Informatika,TIF,NS,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,PHT,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,PHT,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,PHT,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,PHT,Penyampaian Materi,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,PPA,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,PPA,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Teknik Informatika,TIF,PPA,Pengelolaan Perkuliahan,Positif,11
+2025 Ganjil,Teknik Informatika,TIF,PPA,Penyampaian Materi,Positif,14
+2025 Ganjil,Teknik Informatika,TIF,PPA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,RAS1,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,RAS1,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,RAS1,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,RAS1,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,RMNH,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,RMNH,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,RP,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,RP,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TIF,RP,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,RP,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,RP,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,RSP,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,RSP,Pengelolaan Perkuliahan,Negatif,7
+2025 Ganjil,Teknik Informatika,TIF,RSP,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,RSP,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,RSP,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,SA1,Kesan Umum,Positif,13
+2025 Ganjil,Teknik Informatika,TIF,SA1,Pengelolaan Perkuliahan,Negatif,11
+2025 Ganjil,Teknik Informatika,TIF,SA1,Pengelolaan Perkuliahan,Positif,16
+2025 Ganjil,Teknik Informatika,TIF,SA1,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,SA1,Penyampaian Materi,Positif,12
+2025 Ganjil,Teknik Informatika,TIF,SA1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,SA2,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,SA2,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,SA2,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,SA2,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,SA2,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,SP,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,SP,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,SP,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,SP,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TIF,TAK,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,TAK,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TIF,TAK,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,TAK,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,TAK,Penyampaian Materi,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,TNF,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,TNF,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,TNF,Penyampaian Materi,Positif,6
+2025 Ganjil,Teknik Informatika,TIF,TNF,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,WY,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TIF,WY,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,WY,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,WY,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,WY,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TIF,WY,Ucapan dan Doa,Positif,7
+2025 Ganjil,Teknik Informatika,TIF,X1,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,X1,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TIF,X1,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TIF,X1,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TIF,YAS,Kesan Umum,Positif,15
+2025 Ganjil,Teknik Informatika,TIF,YAS,Pengelolaan Perkuliahan,Negatif,9
+2025 Ganjil,Teknik Informatika,TIF,YAS,Pengelolaan Perkuliahan,Positif,11
+2025 Ganjil,Teknik Informatika,TIF,YAS,Penyampaian Materi,Positif,14
+2025 Ganjil,Teknik Informatika,TIF,YAS,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,AAH,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,AAH,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,AAH,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,AAH,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,AAS,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,AAS,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,AAS,Pengelolaan Perkuliahan,Positif,9
+2025 Ganjil,Teknik Informatika,TKOM,AAS,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,AAS,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,AB,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,AB,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,AB,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,AB,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,AFS,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,AFS,Pengelolaan Perkuliahan,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,AFS,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,AFS,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,AK,Kesan Umum,Positif,13
+2025 Ganjil,Teknik Informatika,TKOM,AK,Pengelolaan Perkuliahan,Negatif,11
+2025 Ganjil,Teknik Informatika,TKOM,AK,Pengelolaan Perkuliahan,Positif,14
+2025 Ganjil,Teknik Informatika,TKOM,AK,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,AK,Penyampaian Materi,Positif,11
+2025 Ganjil,Teknik Informatika,TKOM,AK,Ucapan dan Doa,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,AP2,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,AP2,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,AP2,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,ARA,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,ARA,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,ARA,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,ARA,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,ARA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,ASB,Kesan Umum,Positif,12
+2025 Ganjil,Teknik Informatika,TKOM,ASB,Pengelolaan Perkuliahan,Negatif,5
+2025 Ganjil,Teknik Informatika,TKOM,ASB,Pengelolaan Perkuliahan,Positif,13
+2025 Ganjil,Teknik Informatika,TKOM,ASB,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,ASB,Ucapan dan Doa,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,ASH,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,ASH,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,ASH,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,BDS,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,BDS,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,BDS,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,BDS,Penyampaian Materi,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,BDS,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,BHP,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,BHP,Pengelolaan Perkuliahan,Negatif,5
+2025 Ganjil,Teknik Informatika,TKOM,BHP,Pengelolaan Perkuliahan,Positif,10
+2025 Ganjil,Teknik Informatika,TKOM,BHP,Penyampaian Materi,Positif,10
+2025 Ganjil,Teknik Informatika,TKOM,BHP,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,BTH,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,BTH,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,BTH,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,BTH,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,DK,Kesan Umum,Positif,8
+2025 Ganjil,Teknik Informatika,TKOM,DK,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,DK,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,DK,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,DK,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,DKR,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,DKR,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,DKR,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,DKR,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,DPK,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TKOM,DPK,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,DPK,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,DPK,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,ERW,Kesan Umum,Positif,21
+2025 Ganjil,Teknik Informatika,TKOM,ERW,Pengelolaan Perkuliahan,Negatif,12
+2025 Ganjil,Teknik Informatika,TKOM,ERW,Pengelolaan Perkuliahan,Positif,15
+2025 Ganjil,Teknik Informatika,TKOM,ERW,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,ERW,Penyampaian Materi,Positif,18
+2025 Ganjil,Teknik Informatika,TKOM,ERW,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,ES1,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,ES1,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,ES1,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Teknik Informatika,TKOM,ES1,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,ES1,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,ES2,Kesan Umum,Positif,11
+2025 Ganjil,Teknik Informatika,TKOM,ES2,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Teknik Informatika,TKOM,ES2,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,ES2,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,ES2,Penyampaian Materi,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,ES2,Ucapan dan Doa,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,ESP,Kesan Umum,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,ESP,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,ESP,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,ESP,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,FR,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,FR,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,FR,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,FR,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,FR,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,FR,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,FU,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,FU,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,FU,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,FU,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,FU,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,GES,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,GES,Pengelolaan Perkuliahan,Negatif,7
+2025 Ganjil,Teknik Informatika,TKOM,GES,Pengelolaan Perkuliahan,Positif,13
+2025 Ganjil,Teknik Informatika,TKOM,GES,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,GES,Penyampaian Materi,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,GES,Ucapan dan Doa,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,HN,Kesan Umum,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,HN,Pengelolaan Perkuliahan,Negatif,10
+2025 Ganjil,Teknik Informatika,TKOM,HN,Pengelolaan Perkuliahan,Positif,19
+2025 Ganjil,Teknik Informatika,TKOM,HN,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,HN,Penyampaian Materi,Positif,17
+2025 Ganjil,Teknik Informatika,TKOM,HN,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,INS,Pengelolaan Perkuliahan,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,INS,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,INS,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,INS,Penyampaian Materi,Positif,6
+2025 Ganjil,Teknik Informatika,TKOM,INS,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,IT,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,IT,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,KA,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,KA,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,KA,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,KA,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,KA,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,LF,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,LF,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TKOM,LF,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,LF,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,LKO,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,LKO,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,LKO,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,LP,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,LP,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,LP,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,LP,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,MAF,Kesan Umum,Positif,6
+2025 Ganjil,Teknik Informatika,TKOM,MAF,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,MAF,Pengelolaan Perkuliahan,Positif,6
+2025 Ganjil,Teknik Informatika,TKOM,MAF,Penyampaian Materi,Positif,9
+2025 Ganjil,Teknik Informatika,TKOM,MAF,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,MAR,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,MAR,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TKOM,MAR,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,MAR,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,MAR,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,MAR,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,NAF,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,NAF,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,NAF,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,NAF,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,NAF,Penyampaian Materi,Positif,6
+2025 Ganjil,Teknik Informatika,TKOM,NAF,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,ND,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,ND,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,ND,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,ND,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,ND,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,NHS,Kesan Umum,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,NHS,Pengelolaan Perkuliahan,Negatif,8
+2025 Ganjil,Teknik Informatika,TKOM,NHS,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,NHS,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,NHS,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,NJ,Kesan Umum,Positif,10
+2025 Ganjil,Teknik Informatika,TKOM,NJ,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,NJ,Pengelolaan Perkuliahan,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,NJ,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,NJ,Penyampaian Materi,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,NJ,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,PHT,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,PHT,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TKOM,PHT,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,PKW,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,PKW,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,PKW,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,PZ,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,PZ,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,PZ,Pengelolaan Perkuliahan,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,PZ,Penyampaian Materi,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,PZ,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,RAS1,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,RAS1,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,RAS1,Penyampaian Materi,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,RAS1,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,RAS2,Kesan Umum,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,RAS2,Pengelolaan Perkuliahan,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,RAS2,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,RAS2,Penyampaian Materi,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,RAS2,Ucapan dan Doa,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,RP,Kesan Umum,Positif,8
+2025 Ganjil,Teknik Informatika,TKOM,RP,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TKOM,RP,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,RP,Penyampaian Materi,Negatif,1
+2025 Ganjil,Teknik Informatika,TKOM,RP,Penyampaian Materi,Positif,10
+2025 Ganjil,Teknik Informatika,TKOM,RP,Ucapan dan Doa,Positif,3
+2025 Ganjil,Teknik Informatika,TKOM,RRMP,Kesan Umum,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,RRMP,Pengelolaan Perkuliahan,Negatif,9
+2025 Ganjil,Teknik Informatika,TKOM,RRMP,Pengelolaan Perkuliahan,Positif,13
+2025 Ganjil,Teknik Informatika,TKOM,RRMP,Penyampaian Materi,Negatif,2
+2025 Ganjil,Teknik Informatika,TKOM,RRMP,Penyampaian Materi,Positif,6
+2025 Ganjil,Teknik Informatika,TKOM,RRMP,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,RSP,Pengelolaan Perkuliahan,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,RSP,Penyampaian Materi,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,SRA,Kesan Umum,Positif,7
+2025 Ganjil,Teknik Informatika,TKOM,SRA,Pengelolaan Perkuliahan,Negatif,3
+2025 Ganjil,Teknik Informatika,TKOM,SRA,Pengelolaan Perkuliahan,Positif,5
+2025 Ganjil,Teknik Informatika,TKOM,SRA,Penyampaian Materi,Positif,8
+2025 Ganjil,Teknik Informatika,TKOM,SRA,Ucapan dan Doa,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,WK,Kesan Umum,Positif,9
+2025 Ganjil,Teknik Informatika,TKOM,WK,Pengelolaan Perkuliahan,Negatif,6
+2025 Ganjil,Teknik Informatika,TKOM,WK,Pengelolaan Perkuliahan,Positif,10
+2025 Ganjil,Teknik Informatika,TKOM,WK,Penyampaian Materi,Positif,8
+2025 Ganjil,Teknik Informatika,TKOM,WK,Ucapan dan Doa,Positif,2
+2025 Ganjil,Teknik Informatika,TKOM,YAS,Kesan Umum,Positif,1
+2025 Ganjil,Teknik Informatika,TKOM,YAS,Pengelolaan Perkuliahan,Negatif,4
+2025 Ganjil,Teknik Informatika,TKOM,YAS,Pengelolaan Perkuliahan,Positif,4
+2025 Ganjil,Teknik Informatika,TKOM,YAS,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,MSI,AP1,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,MSI,AP1,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,MSI,DER,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,MSI,DER,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,MSI,FP,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,MSI,FP,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,MSI,HA,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,MSI,HA,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,MSI,HA,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,MSI,HT,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,MSI,IA2,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,MSI,IA2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,MSI,MCS,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,MSI,RSS,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,MSI,RSS,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,MSI,RSS,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,MSI,RSS,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,MSI,UH,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,MSI,UH,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,MSI,WSW,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,PTI,ADH,Kesan Umum,Positif,14
+2025 Genap,Sistem Informasi,PTI,ADH,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Sistem Informasi,PTI,ADH,Pengelolaan Perkuliahan,Positif,21
+2025 Genap,Sistem Informasi,PTI,ADH,Penyampaian Materi,Negatif,6
+2025 Genap,Sistem Informasi,PTI,ADH,Penyampaian Materi,Positif,17
+2025 Genap,Sistem Informasi,PTI,ADH,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,PTI,AHB,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,PTI,AHB,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,PTI,AHB,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,PTI,AHB,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,PTI,AR2,Kesan Umum,Positif,8
+2025 Genap,Sistem Informasi,PTI,AR2,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Sistem Informasi,PTI,AR2,Pengelolaan Perkuliahan,Positif,18
+2025 Genap,Sistem Informasi,PTI,AR2,Penyampaian Materi,Negatif,4
+2025 Genap,Sistem Informasi,PTI,AR2,Penyampaian Materi,Positif,15
+2025 Genap,Sistem Informasi,PTI,AR2,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,PTI,AS1,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,PTI,AS1,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,PTI,AS2,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,PTI,AS2,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,PTI,AS2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,PTI,AS2,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,PTI,AS2,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,PTI,BTH,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,PTI,BTH,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,PTI,DK,Kesan Umum,Positif,4
+2025 Genap,Sistem Informasi,PTI,DK,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,PTI,DK,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,PTI,DK,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,PTI,EZ,Kesan Umum,Positif,4
+2025 Genap,Sistem Informasi,PTI,EZ,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,PTI,EZ,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Sistem Informasi,PTI,EZ,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,PTI,EZ,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,PTI,FA,Kesan Umum,Positif,20
+2025 Genap,Sistem Informasi,PTI,FA,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Sistem Informasi,PTI,FA,Pengelolaan Perkuliahan,Positif,17
+2025 Genap,Sistem Informasi,PTI,FA,Penyampaian Materi,Negatif,6
+2025 Genap,Sistem Informasi,PTI,FA,Penyampaian Materi,Positif,16
+2025 Genap,Sistem Informasi,PTI,FA,Ucapan dan Doa,Positif,6
+2025 Genap,Sistem Informasi,PTI,FP,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,PTI,FP,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,PTI,FP,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,PTI,FP,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,PTI,GFA,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,PTI,GFA,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Sistem Informasi,PTI,GFA,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,PTI,GFA,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,PTI,GFA,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,PTI,HF,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,PTI,HF,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,PTI,HF,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,PTI,HF,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,PTI,HF,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,PTI,HF,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,PTI,IT,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,PTI,IT,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,PTI,IT,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,PTI,IT,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,PTI,K,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,PTI,K,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,PTI,K,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,PTI,K,Penyampaian Materi,Negatif,4
+2025 Genap,Sistem Informasi,PTI,K,Penyampaian Materi,Positif,6
+2025 Genap,Sistem Informasi,PTI,KR,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,PTI,KR,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,PTI,KR,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,PTI,KR,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,PTI,MA1,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,PTI,MA1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,PTI,MA1,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,PTI,MSRB1,Kesan Umum,Positif,12
+2025 Genap,Sistem Informasi,PTI,MSRB1,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,PTI,MSRB1,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,PTI,MSRB1,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,PTI,MSRB1,Penyampaian Materi,Positif,14
+2025 Genap,Sistem Informasi,PTI,MSRB1,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,PTI,NH,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,PTI,NH,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,PTI,NH,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,PTI,NH,Penyampaian Materi,Negatif,3
+2025 Genap,Sistem Informasi,PTI,NH,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,PTI,NH,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,PTI,OP,Kesan Umum,Positif,11
+2025 Genap,Sistem Informasi,PTI,OP,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,PTI,OP,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Sistem Informasi,PTI,OP,Penyampaian Materi,Positif,10
+2025 Genap,Sistem Informasi,PTI,OP,Ucapan dan Doa,Positif,4
+2025 Genap,Sistem Informasi,PTI,PHT,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,PTI,PHT,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,PTI,PZ,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,PTI,PZ,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,PTI,SA2,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,PTI,SA2,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,PTI,SA2,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,PTI,SAW,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,PTI,SAW,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Sistem Informasi,PTI,SAW,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,PTI,SH,Kesan Umum,Positif,4
+2025 Genap,Sistem Informasi,PTI,SH,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,PTI,SH,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,PTI,SH,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,PTI,SH,Penyampaian Materi,Positif,7
+2025 Genap,Sistem Informasi,PTI,SH,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,PTI,SHW1,Kesan Umum,Positif,6
+2025 Genap,Sistem Informasi,PTI,SHW1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,PTI,SHW1,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,PTI,SHW1,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,PTI,SHW1,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,PTI,SHW1,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,PTI,T,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,PTI,T,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,PTI,T,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Sistem Informasi,PTI,T,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,PTI,T,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,PTI,TA,Kesan Umum,Positif,17
+2025 Genap,Sistem Informasi,PTI,TA,Pengelolaan Perkuliahan,Negatif,6
+2025 Genap,Sistem Informasi,PTI,TA,Pengelolaan Perkuliahan,Positif,22
+2025 Genap,Sistem Informasi,PTI,TA,Penyampaian Materi,Negatif,4
+2025 Genap,Sistem Informasi,PTI,TA,Penyampaian Materi,Positif,21
+2025 Genap,Sistem Informasi,PTI,TA,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,PTI,UH,Kesan Umum,Positif,7
+2025 Genap,Sistem Informasi,PTI,UH,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,PTI,UH,Pengelolaan Perkuliahan,Positif,15
+2025 Genap,Sistem Informasi,PTI,UH,Penyampaian Materi,Positif,9
+2025 Genap,Sistem Informasi,PTI,WSW,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,PTI,WSW,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,PTI,WSW,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,PTI,WSW,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,AA1,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,AA1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,AA1,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,AA1,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,AAH,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,AAH,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,AAH,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,AHB,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,ANR,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,SI,ANR,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,SI,ANR,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,ANR,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,ANR,Penyampaian Materi,Positif,6
+2025 Genap,Sistem Informasi,SI,ANR,Ucapan dan Doa,Positif,4
+2025 Genap,Sistem Informasi,SI,AP1,Kesan Umum,Positif,6
+2025 Genap,Sistem Informasi,SI,AP1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,AP1,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,SI,AP1,Penyampaian Materi,Positif,6
+2025 Genap,Sistem Informasi,SI,AP1,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,APK,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,APK,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,ARA,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,ARA,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,SI,ARA,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,ARA,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,ARP,Kesan Umum,Positif,11
+2025 Genap,Sistem Informasi,SI,ARP,Pengelolaan Perkuliahan,Negatif,6
+2025 Genap,Sistem Informasi,SI,ARP,Pengelolaan Perkuliahan,Positif,13
+2025 Genap,Sistem Informasi,SI,ARP,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,ARP,Penyampaian Materi,Positif,16
+2025 Genap,Sistem Informasi,SI,ARP,Ucapan dan Doa,Positif,5
+2025 Genap,Sistem Informasi,SI,AS1,Kesan Umum,Positif,10
+2025 Genap,Sistem Informasi,SI,AS1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,AS1,Pengelolaan Perkuliahan,Positif,10
+2025 Genap,Sistem Informasi,SI,AS1,Penyampaian Materi,Positif,13
+2025 Genap,Sistem Informasi,SI,AS1,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,SI,AS2,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,AS2,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Sistem Informasi,SI,AS2,Penyampaian Materi,Positif,7
+2025 Genap,Sistem Informasi,SI,AS2,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,AWW,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,AWW,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,AWW,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,AWW,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,SI,AWW,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,BR,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,BR,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,BR,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,SI,BR,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,BR,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,BSP,Kesan Umum,Positif,9
+2025 Genap,Sistem Informasi,SI,BSP,Pengelolaan Perkuliahan,Negatif,13
+2025 Genap,Sistem Informasi,SI,BSP,Pengelolaan Perkuliahan,Positif,14
+2025 Genap,Sistem Informasi,SI,BSP,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,SI,BSP,Penyampaian Materi,Positif,20
+2025 Genap,Sistem Informasi,SI,BSP,Ucapan dan Doa,Positif,5
+2025 Genap,Sistem Informasi,SI,BTH,Kesan Umum,Positif,10
+2025 Genap,Sistem Informasi,SI,BTH,Pengelolaan Perkuliahan,Positif,14
+2025 Genap,Sistem Informasi,SI,BTH,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,BTH,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,SI,BTH,Ucapan dan Doa,Positif,4
+2025 Genap,Sistem Informasi,SI,DCAN,Kesan Umum,Positif,8
+2025 Genap,Sistem Informasi,SI,DCAN,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,DCAN,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,SI,DCAN,Penyampaian Materi,Positif,7
+2025 Genap,Sistem Informasi,SI,DCAN,Ucapan dan Doa,Positif,4
+2025 Genap,Sistem Informasi,SI,DER,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,DER,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,DER,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,DK,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,DK,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,DK,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,DP1,Kesan Umum,Positif,4
+2025 Genap,Sistem Informasi,SI,DP1,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Sistem Informasi,SI,DP1,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,SI,DP1,Penyampaian Materi,Positif,8
+2025 Genap,Sistem Informasi,SI,DP1,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,DP2,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,DP2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,DP2,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,DP2,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,DPRM,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,DPRM,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,DPRM,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,DPRM,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,ES4,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,ES4,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,ES4,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,ES4,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,FAS1,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,SI,FAS1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,FAS1,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,FP,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,FP,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,FP,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,FR,Kesan Umum,Positif,7
+2025 Genap,Sistem Informasi,SI,FR,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,FR,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,FR,Ucapan dan Doa,Positif,4
+2025 Genap,Sistem Informasi,SI,GD,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,GD,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,GD,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,SI,GD,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,GFA,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,SI,GFA,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,GFA,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,SI,GFA,Penyampaian Materi,Positif,10
+2025 Genap,Sistem Informasi,SI,GFA,Ucapan dan Doa,Positif,6
+2025 Genap,Sistem Informasi,SI,HA,Kesan Umum,Positif,8
+2025 Genap,Sistem Informasi,SI,HA,Pengelolaan Perkuliahan,Negatif,7
+2025 Genap,Sistem Informasi,SI,HA,Pengelolaan Perkuliahan,Positif,10
+2025 Genap,Sistem Informasi,SI,HA,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,HA,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,HA,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,SI,HSD,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,HSD,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,HSD,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,HSD,Penyampaian Materi,Positif,6
+2025 Genap,Sistem Informasi,SI,HSD,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,HT,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,HT,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,SI,HT,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,SI,HT,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,SI,HT,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,HT,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,I,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,I,Pengelolaan Perkuliahan,Positif,7
+2025 Genap,Sistem Informasi,SI,I,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,I,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,IA1,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,SI,IA1,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,SI,IA1,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,SI,IA1,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,IA1,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,SI,IA1,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,SI,IA2,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,SI,IA2,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,SI,IA2,Pengelolaan Perkuliahan,Positif,10
+2025 Genap,Sistem Informasi,SI,IA2,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,SI,IA2,Ucapan dan Doa,Positif,6
+2025 Genap,Sistem Informasi,SI,INS,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,INS,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,K,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,K,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,SI,K,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,K,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,KR,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,KR,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,KR,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,KR,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,LF,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,LF,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,LF,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,SI,LF,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,LSW,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,LSW,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,LSW,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,MA1,Kesan Umum,Positif,8
+2025 Genap,Sistem Informasi,SI,MA1,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,SI,MA1,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Sistem Informasi,SI,MA1,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,MA1,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,SI,MA1,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,MAA,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,MAA,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,SI,MAA,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,MCS,Kesan Umum,Positif,10
+2025 Genap,Sistem Informasi,SI,MCS,Pengelolaan Perkuliahan,Negatif,7
+2025 Genap,Sistem Informasi,SI,MCS,Pengelolaan Perkuliahan,Positif,7
+2025 Genap,Sistem Informasi,SI,MCS,Penyampaian Materi,Negatif,3
+2025 Genap,Sistem Informasi,SI,MCS,Penyampaian Materi,Positif,8
+2025 Genap,Sistem Informasi,SI,MCS,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,MDP,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,MDP,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,MDP,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,MSRB1,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,MSRB1,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,MSRB1,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,MTA,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,MTA,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,MTA,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,MTM,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,MTM,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,MTM,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,NHW,Kesan Umum,Positif,14
+2025 Genap,Sistem Informasi,SI,NHW,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Sistem Informasi,SI,NHW,Pengelolaan Perkuliahan,Positif,15
+2025 Genap,Sistem Informasi,SI,NHW,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,SI,NHW,Penyampaian Materi,Positif,11
+2025 Genap,Sistem Informasi,SI,NHW,Ucapan dan Doa,Positif,8
+2025 Genap,Sistem Informasi,SI,NJ,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,NJ,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,NJ,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,NJ,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,NYS,Kesan Umum,Positif,11
+2025 Genap,Sistem Informasi,SI,NYS,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Sistem Informasi,SI,NYS,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,SI,NYS,Penyampaian Materi,Positif,12
+2025 Genap,Sistem Informasi,SI,NYS,Ucapan dan Doa,Positif,6
+2025 Genap,Sistem Informasi,SI,OP,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,OP,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,OP,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,PHT,Kesan Umum,Positif,9
+2025 Genap,Sistem Informasi,SI,PHT,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,SI,PHT,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,SI,PHT,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,PHT,Penyampaian Materi,Positif,6
+2025 Genap,Sistem Informasi,SI,PHT,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,SI,PPA,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,PPA,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,PPA,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,SI,PPA,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,PPA,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,RAMA,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,RAMA,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,RAMA,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,RAMA,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,RSS,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,RSS,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,SI,RSS,Pengelolaan Perkuliahan,Positif,15
+2025 Genap,Sistem Informasi,SI,RSS,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,RSS,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,SI,RSS,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,SI,S,Kesan Umum,Positif,10
+2025 Genap,Sistem Informasi,SI,S,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,SI,S,Pengelolaan Perkuliahan,Positif,10
+2025 Genap,Sistem Informasi,SI,S,Penyampaian Materi,Positif,7
+2025 Genap,Sistem Informasi,SI,S,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,SA1,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,SA1,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,SA2,Kesan Umum,Positif,4
+2025 Genap,Sistem Informasi,SI,SA2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,SAW,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,SAW,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,SAW,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,SAW,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,SH,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,SI,SHW1,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,SI,SHW1,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Sistem Informasi,SI,SHW1,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,SI,SHW1,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,SP,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,SP,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,T,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,SI,T,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Sistem Informasi,SI,T,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,SI,T,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,T,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,T,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,TA,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,TA,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,TA,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,TA,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,SI,UH,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,UH,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,UH,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,SI,UH,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,UH,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,SI,WP,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,WP,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,SI,WP,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,SI,WP,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,SI,WP,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,SI,WSW,Kesan Umum,Positif,7
+2025 Genap,Sistem Informasi,SI,WSW,Pengelolaan Perkuliahan,Negatif,9
+2025 Genap,Sistem Informasi,SI,WSW,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,SI,WSW,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,SI,WSW,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,SI,WSW,Ucapan dan Doa,Positif,3
+2025 Genap,Sistem Informasi,SI,YAS,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,SI,YAS,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,SI,YAS,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,SI,YAS,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,SI,YAS,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,AA2,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,TI,AA2,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,TI,AA2,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,AA2,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,TI,AHB,Kesan Umum,Positif,9
+2025 Genap,Sistem Informasi,TI,AHB,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Sistem Informasi,TI,AHB,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Sistem Informasi,TI,AHB,Penyampaian Materi,Positif,9
+2025 Genap,Sistem Informasi,TI,AK,Kesan Umum,Positif,7
+2025 Genap,Sistem Informasi,TI,AK,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Sistem Informasi,TI,AK,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,AK,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,ANR,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,TI,ANR,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,ANR,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,TI,AP2,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,AP2,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,APK,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,TI,APK,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,TI,APK,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,APK,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,TI,ARA,Kesan Umum,Positif,7
+2025 Genap,Sistem Informasi,TI,ARA,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,TI,ARA,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,TI,ARA,Penyampaian Materi,Positif,8
+2025 Genap,Sistem Informasi,TI,ARP,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,TI,ARP,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,TI,ARP,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,ARP,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,TI,ARP,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,AS1,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,AS1,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,TI,AS1,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Sistem Informasi,TI,AS1,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,TI,AS2,Kesan Umum,Positif,6
+2025 Genap,Sistem Informasi,TI,AS2,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,AS2,Pengelolaan Perkuliahan,Positif,10
+2025 Genap,Sistem Informasi,TI,AS2,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,TI,AS2,Penyampaian Materi,Positif,10
+2025 Genap,Sistem Informasi,TI,AW1,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,AW1,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Sistem Informasi,TI,AW1,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,TI,AW1,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,TI,AWW,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,AWW,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,AWW,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,AWW,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,TI,AWW,Penyampaian Materi,Positif,6
+2025 Genap,Sistem Informasi,TI,BR,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,TI,BR,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,TI,BR,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,TI,BR,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,TI,BR,Penyampaian Materi,Positif,11
+2025 Genap,Sistem Informasi,TI,BR,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,BTH,Kesan Umum,Positif,18
+2025 Genap,Sistem Informasi,TI,BTH,Pengelolaan Perkuliahan,Negatif,9
+2025 Genap,Sistem Informasi,TI,BTH,Pengelolaan Perkuliahan,Positif,15
+2025 Genap,Sistem Informasi,TI,BTH,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,TI,BTH,Penyampaian Materi,Positif,18
+2025 Genap,Sistem Informasi,TI,BTH,Ucapan dan Doa,Positif,4
+2025 Genap,Sistem Informasi,TI,DCAN,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,DCAN,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,DCAN,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,TI,DER,Kesan Umum,Positif,13
+2025 Genap,Sistem Informasi,TI,DER,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,TI,DER,Penyampaian Materi,Positif,10
+2025 Genap,Sistem Informasi,TI,DER,Ucapan dan Doa,Positif,4
+2025 Genap,Sistem Informasi,TI,DK,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,DK,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,TI,DP1,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,DP1,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,DP1,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,TI,DP1,Penyampaian Materi,Positif,7
+2025 Genap,Sistem Informasi,TI,DP1,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,TI,DWB,Kesan Umum,Positif,8
+2025 Genap,Sistem Informasi,TI,DWB,Pengelolaan Perkuliahan,Negatif,9
+2025 Genap,Sistem Informasi,TI,DWB,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Sistem Informasi,TI,DWB,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,TI,DWB,Penyampaian Materi,Positif,12
+2025 Genap,Sistem Informasi,TI,DWB,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,ES1,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Sistem Informasi,TI,ES1,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,TI,ES1,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,TI,FAB,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,FAB,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,FAB,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,TI,FAB,Penyampaian Materi,Positif,7
+2025 Genap,Sistem Informasi,TI,FAB,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,FAH,Kesan Umum,Positif,7
+2025 Genap,Sistem Informasi,TI,FAH,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,TI,FAH,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,FAH,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,TI,FAS2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,FAS2,Penyampaian Materi,Positif,2
+2025 Genap,Sistem Informasi,TI,FAS2,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,HF,Kesan Umum,Positif,12
+2025 Genap,Sistem Informasi,TI,HF,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Sistem Informasi,TI,HF,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,TI,HF,Penyampaian Materi,Positif,15
+2025 Genap,Sistem Informasi,TI,HF,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,TI,HT,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,HT,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,TI,HT,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,TI,IA1,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,TI,IA1,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,IA1,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Sistem Informasi,TI,IA1,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,TI,IA1,Penyampaian Materi,Positif,7
+2025 Genap,Sistem Informasi,TI,IA1,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,TI,INS,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,INS,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,INS,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,INS,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,KA,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,TI,KA,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,KA,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,KA,Ucapan dan Doa,Positif,2
+2025 Genap,Sistem Informasi,TI,LF,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,LF,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Sistem Informasi,TI,LF,Penyampaian Materi,Positif,6
+2025 Genap,Sistem Informasi,TI,M,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,TI,M,Pengelolaan Perkuliahan,Negatif,10
+2025 Genap,Sistem Informasi,TI,M,Pengelolaan Perkuliahan,Positif,14
+2025 Genap,Sistem Informasi,TI,M,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,TI,M,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,TI,MAA,Kesan Umum,Positif,11
+2025 Genap,Sistem Informasi,TI,MAA,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,MAA,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,TI,MAA,Penyampaian Materi,Positif,15
+2025 Genap,Sistem Informasi,TI,MAA,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,MCS,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,MCS,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,MCS,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,MCS,Penyampaian Materi,Positif,14
+2025 Genap,Sistem Informasi,TI,MCS,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,MD2,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,TI,MD2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,MD2,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,TI,MD2,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,MNV,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,TI,MNV,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,MNV,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,TI,NH,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,TI,NH,Pengelolaan Perkuliahan,Negatif,7
+2025 Genap,Sistem Informasi,TI,NH,Pengelolaan Perkuliahan,Positif,7
+2025 Genap,Sistem Informasi,TI,NH,Penyampaian Materi,Negatif,2
+2025 Genap,Sistem Informasi,TI,NH,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,TI,NH,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,NHW,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Sistem Informasi,TI,NHW,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,NHW,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,TI,NJ,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,NJ,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,TI,NJ,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,TI,NJ,Penyampaian Materi,Positif,4
+2025 Genap,Sistem Informasi,TI,NYS,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,NYS,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,TI,NYS,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Sistem Informasi,TI,NYS,Penyampaian Materi,Positif,3
+2025 Genap,Sistem Informasi,TI,NYS,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,PHT,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,PHT,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,PZ,Kesan Umum,Positif,8
+2025 Genap,Sistem Informasi,TI,PZ,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Sistem Informasi,TI,PZ,Pengelolaan Perkuliahan,Positif,16
+2025 Genap,Sistem Informasi,TI,PZ,Penyampaian Materi,Negatif,4
+2025 Genap,Sistem Informasi,TI,PZ,Penyampaian Materi,Positif,19
+2025 Genap,Sistem Informasi,TI,PZ,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,RCW,Kesan Umum,Positif,4
+2025 Genap,Sistem Informasi,TI,RCW,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Sistem Informasi,TI,RCW,Penyampaian Materi,Positif,8
+2025 Genap,Sistem Informasi,TI,RSS,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,RSS,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Sistem Informasi,TI,RSS,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,RSS,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,S,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,TI,S,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,S,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,S,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,SA1,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,TI,SA1,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Sistem Informasi,TI,SA1,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,SAW,Kesan Umum,Positif,2
+2025 Genap,Sistem Informasi,TI,SAW,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Sistem Informasi,TI,SAW,Penyampaian Materi,Positif,7
+2025 Genap,Sistem Informasi,TI,SHW1,Kesan Umum,Positif,5
+2025 Genap,Sistem Informasi,TI,SHW1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,TI,SHW1,Pengelolaan Perkuliahan,Positif,7
+2025 Genap,Sistem Informasi,TI,SHW1,Penyampaian Materi,Positif,9
+2025 Genap,Sistem Informasi,TI,T,Kesan Umum,Positif,9
+2025 Genap,Sistem Informasi,TI,T,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,T,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,TI,T,Penyampaian Materi,Negatif,1
+2025 Genap,Sistem Informasi,TI,T,Penyampaian Materi,Positif,11
+2025 Genap,Sistem Informasi,TI,T,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,TA,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,TI,TA,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Sistem Informasi,TI,TA,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,TA,Penyampaian Materi,Positif,5
+2025 Genap,Sistem Informasi,TI,TSP,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,TI,TSP,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,TI,TSP,Penyampaian Materi,Positif,6
+2025 Genap,Sistem Informasi,TI,TSP,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,UH,Kesan Umum,Positif,3
+2025 Genap,Sistem Informasi,TI,UH,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Sistem Informasi,TI,UH,Penyampaian Materi,Positif,1
+2025 Genap,Sistem Informasi,TI,WP,Kesan Umum,Positif,7
+2025 Genap,Sistem Informasi,TI,WP,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Sistem Informasi,TI,WP,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,WP,Penyampaian Materi,Positif,11
+2025 Genap,Sistem Informasi,TI,WP,Ucapan dan Doa,Positif,1
+2025 Genap,Sistem Informasi,TI,WY,Kesan Umum,Positif,1
+2025 Genap,Sistem Informasi,TI,WY,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Sistem Informasi,TI,WY,Penyampaian Materi,Positif,5
+2025 Genap,Teknik Informatika,DILKOM,AAS,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,DILKOM,AAS,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,DILKOM,AAS,Penyampaian Materi,Positif,4
+2025 Genap,Teknik Informatika,DILKOM,CD,Kesan Umum,Positif,6
+2025 Genap,Teknik Informatika,DILKOM,CD,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,DILKOM,EFAB,Penyampaian Materi,Positif,5
+2025 Genap,Teknik Informatika,DILKOM,ENY,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,DILKOM,ENY,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,DILKOM,ENY,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,DILKOM,FU,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,DILKOM,FU,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,DILKOM,FU,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,DILKOM,FU,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,DILKOM,HN,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,DILKOM,HN,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,DILKOM,LM,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,DILKOM,LM,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,DILKOM,LM,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,DILKOM,LM,Penyampaian Materi,Positif,7
+2025 Genap,Teknik Informatika,DILKOM,SRA,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,DILKOM,SRA,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,DILKOM,SRA,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,DILKOM,TAK,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,DILKOM,TAK,Penyampaian Materi,Positif,9
+2025 Genap,Teknik Informatika,DILKOM,WFM,Kesan Umum,Positif,10
+2025 Genap,Teknik Informatika,DILKOM,WFM,Penyampaian Materi,Positif,12
+2025 Genap,Teknik Informatika,MILKOM,AA1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,AA1,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,AA1,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,AAS,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,AAS,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,AAS,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,AAS,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,AB,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,AB,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,AB,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,AR1,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,AR1,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,ASB,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,ASB,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,ASB,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,BHP,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,BHP,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,BHP,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,BHP,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,BP,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,BP,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,CD,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,DK,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,DK,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,EFAB,Kesan Umum,Positif,15
+2025 Genap,Teknik Informatika,MILKOM,EFAB,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,EFAB,Pengelolaan Perkuliahan,Positif,14
+2025 Genap,Teknik Informatika,MILKOM,EFAB,Penyampaian Materi,Positif,17
+2025 Genap,Teknik Informatika,MILKOM,EFAB,Ucapan dan Doa,Positif,13
+2025 Genap,Teknik Informatika,MILKOM,ENY,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,ENY,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Teknik Informatika,MILKOM,ENY,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,MILKOM,ENY,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,ES2,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,ES2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,ES2,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,ES2,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,ESP,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,FU,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,MILKOM,FU,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,FU,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,HN,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,HN,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,MILKOM,HN,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,HT,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,HT,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,HT,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,HT,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,MILKOM,KA,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,KA,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,LM,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,LM,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,LM,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,RRMP,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,MILKOM,RRMP,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,RRMP,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,RRMP,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,RSP,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,SRA,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,SRA,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,SRA,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,MILKOM,TAK,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,MILKOM,TAK,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,TNF,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,MILKOM,TNF,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,MILKOM,TNF,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Teknik Informatika,MILKOM,TNF,Penyampaian Materi,Positif,4
+2025 Genap,Teknik Informatika,MILKOM,TNF,Ucapan dan Doa,Positif,4
+2025 Genap,Teknik Informatika,MILKOM,WFM,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,MILKOM,WFM,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,MILKOM,WFM,Penyampaian Materi,Positif,4
+2025 Genap,Teknik Informatika,MILKOM,WFM,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,MILKOM,YAS,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,AA1,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,AA1,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TIF,AA1,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TIF,AA2,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,AA2,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,AA2,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,AAS,Kesan Umum,Positif,8
+2025 Genap,Teknik Informatika,TIF,AAS,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,AAS,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Teknik Informatika,TIF,AAS,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,AAS,Penyampaian Materi,Positif,11
+2025 Genap,Teknik Informatika,TIF,AAS,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,TIF,AB,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,AB,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TIF,AB,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TIF,AB,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TIF,ACF,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,ACF,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,ACF,Penyampaian Materi,Negatif,2
+2025 Genap,Teknik Informatika,TIF,ACF,Penyampaian Materi,Positif,4
+2025 Genap,Teknik Informatika,TIF,AHB,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,AHB,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,AHB,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TIF,AHB,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,AHB,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,AK,Kesan Umum,Positif,4
+2025 Genap,Teknik Informatika,TIF,AK,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,AK,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TIF,AK,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,AK,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TIF,AK,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,APK,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,APK,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TIF,APK,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TIF,APK,Penyampaian Materi,Positif,11
+2025 Genap,Teknik Informatika,TIF,APK,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,TIF,AR1,Kesan Umum,Positif,7
+2025 Genap,Teknik Informatika,TIF,AR1,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,AR1,Pengelolaan Perkuliahan,Positif,10
+2025 Genap,Teknik Informatika,TIF,AR1,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,AR1,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TIF,AR1,Ucapan dan Doa,Positif,5
+2025 Genap,Teknik Informatika,TIF,ARA,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,ARA,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TIF,AWW,Kesan Umum,Positif,6
+2025 Genap,Teknik Informatika,TIF,AWW,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Teknik Informatika,TIF,AWW,Pengelolaan Perkuliahan,Positif,12
+2025 Genap,Teknik Informatika,TIF,AWW,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,AWW,Penyampaian Materi,Positif,6
+2025 Genap,Teknik Informatika,TIF,AWW,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,TIF,BDS,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,BDS,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,BDS,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TIF,BDS,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,BDS,Penyampaian Materi,Positif,7
+2025 Genap,Teknik Informatika,TIF,BDS,Ucapan dan Doa,Positif,7
+2025 Genap,Teknik Informatika,TIF,BP,Kesan Umum,Positif,6
+2025 Genap,Teknik Informatika,TIF,BP,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TIF,BP,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,BP,Penyampaian Materi,Positif,10
+2025 Genap,Teknik Informatika,TIF,BP,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TIF,CD,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,CD,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,CD,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,CD,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,CD,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,CD,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,DK,Kesan Umum,Positif,6
+2025 Genap,Teknik Informatika,TIF,DK,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TIF,DK,Pengelolaan Perkuliahan,Positif,12
+2025 Genap,Teknik Informatika,TIF,DK,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,DK,Penyampaian Materi,Positif,6
+2025 Genap,Teknik Informatika,TIF,DKR,Kesan Umum,Positif,5
+2025 Genap,Teknik Informatika,TIF,DKR,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TIF,DKR,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TIF,DPK,Kesan Umum,Positif,5
+2025 Genap,Teknik Informatika,TIF,DPK,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Teknik Informatika,TIF,DPK,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,DPK,Penyampaian Materi,Positif,6
+2025 Genap,Teknik Informatika,TIF,EFAB,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,EFAB,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,EFAB,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,EFAB,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TIF,ES1,Kesan Umum,Positif,9
+2025 Genap,Teknik Informatika,TIF,ES1,Pengelolaan Perkuliahan,Negatif,9
+2025 Genap,Teknik Informatika,TIF,ES1,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Teknik Informatika,TIF,ES1,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,ES1,Penyampaian Materi,Positif,7
+2025 Genap,Teknik Informatika,TIF,ES1,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,TIF,ES3,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,ES3,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,ES3,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TIF,ES3,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TIF,ES3,Ucapan dan Doa,Positif,8
+2025 Genap,Teknik Informatika,TIF,ESP,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,ESP,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,ESP,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TIF,ESP,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,ESP,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TIF,ESP,Ucapan dan Doa,Positif,6
+2025 Genap,Teknik Informatika,TIF,EZ,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,FAB,Kesan Umum,Positif,5
+2025 Genap,Teknik Informatika,TIF,FAB,Pengelolaan Perkuliahan,Negatif,5
+2025 Genap,Teknik Informatika,TIF,FAB,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TIF,FAB,Penyampaian Materi,Positif,9
+2025 Genap,Teknik Informatika,TIF,FAB,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,TIF,FAH,Kesan Umum,Positif,4
+2025 Genap,Teknik Informatika,TIF,FAH,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,FAH,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TIF,FAH,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,FAH,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TIF,FAH,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,FR,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,FR,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,FR,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,GTIT,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,GTIT,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TIF,GTIT,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,HSD,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,HSD,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,HSD,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TIF,HSD,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,I,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,I,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,I,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TIF,I,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TIF,INS,Kesan Umum,Positif,10
+2025 Genap,Teknik Informatika,TIF,INS,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,INS,Pengelolaan Perkuliahan,Positif,12
+2025 Genap,Teknik Informatika,TIF,INS,Penyampaian Materi,Negatif,2
+2025 Genap,Teknik Informatika,TIF,INS,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TIF,INS,Ucapan dan Doa,Positif,7
+2025 Genap,Teknik Informatika,TIF,KA,Kesan Umum,Positif,7
+2025 Genap,Teknik Informatika,TIF,KA,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,KA,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Teknik Informatika,TIF,KA,Penyampaian Materi,Positif,5
+2025 Genap,Teknik Informatika,TIF,LF,Kesan Umum,Positif,8
+2025 Genap,Teknik Informatika,TIF,LF,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,LF,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TIF,LF,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,LF,Penyampaian Materi,Positif,10
+2025 Genap,Teknik Informatika,TIF,LF,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TIF,LKO,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,LKO,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,LKO,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TIF,LKO,Penyampaian Materi,Negatif,2
+2025 Genap,Teknik Informatika,TIF,LKO,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TIF,M,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,M,Pengelolaan Perkuliahan,Negatif,14
+2025 Genap,Teknik Informatika,TIF,M,Pengelolaan Perkuliahan,Positif,22
+2025 Genap,Teknik Informatika,TIF,M,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,M,Penyampaian Materi,Positif,5
+2025 Genap,Teknik Informatika,TIF,MAF,Kesan Umum,Positif,11
+2025 Genap,Teknik Informatika,TIF,MAF,Pengelolaan Perkuliahan,Negatif,8
+2025 Genap,Teknik Informatika,TIF,MAF,Pengelolaan Perkuliahan,Positif,13
+2025 Genap,Teknik Informatika,TIF,MAF,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,MAF,Penyampaian Materi,Positif,16
+2025 Genap,Teknik Informatika,TIF,MAF,Ucapan dan Doa,Positif,8
+2025 Genap,Teknik Informatika,TIF,MAR,Kesan Umum,Positif,13
+2025 Genap,Teknik Informatika,TIF,MAR,Pengelolaan Perkuliahan,Negatif,6
+2025 Genap,Teknik Informatika,TIF,MAR,Pengelolaan Perkuliahan,Positif,11
+2025 Genap,Teknik Informatika,TIF,MAR,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,MAR,Penyampaian Materi,Positif,12
+2025 Genap,Teknik Informatika,TIF,MAR,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,MCBU,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,MCBU,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TIF,MCBU,Pengelolaan Perkuliahan,Positif,7
+2025 Genap,Teknik Informatika,TIF,MCBU,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,MD1,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,MD1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,MD1,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,MD1,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,MD2,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,MD2,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,MD2,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Teknik Informatika,TIF,MD2,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TIF,MD2,Ucapan dan Doa,Positif,6
+2025 Genap,Teknik Informatika,TIF,MDP,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,MDP,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,MDP,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TIF,MDP,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,MF,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,MF,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,MF,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TIF,MF,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,MMH,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,MMH,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,MMH,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,MSJ,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,MSJ,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,MSJ,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TIF,MSJ,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,MSJ,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TIF,MTA,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,MTA,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,MTA,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TIF,MTA,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TIF,MTM,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,MTM,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,MTM,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TIF,MTM,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TIF,NH,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,NH,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,NH,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TIF,NH,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,NH,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TIF,NH,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,NS,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,NS,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TIF,NS,Penyampaian Materi,Positif,6
+2025 Genap,Teknik Informatika,TIF,NS,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TIF,PHT,Kesan Umum,Positif,7
+2025 Genap,Teknik Informatika,TIF,PHT,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TIF,PHT,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Teknik Informatika,TIF,PHT,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,PHT,Penyampaian Materi,Positif,7
+2025 Genap,Teknik Informatika,TIF,PHT,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,TIF,PPA,Kesan Umum,Positif,8
+2025 Genap,Teknik Informatika,TIF,PPA,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,PPA,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Teknik Informatika,TIF,PPA,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,PPA,Penyampaian Materi,Positif,10
+2025 Genap,Teknik Informatika,TIF,PPA,Ucapan dan Doa,Positif,4
+2025 Genap,Teknik Informatika,TIF,RAS1,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,RAS1,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,RAS1,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TIF,RAS1,Penyampaian Materi,Negatif,2
+2025 Genap,Teknik Informatika,TIF,RAS1,Penyampaian Materi,Positif,9
+2025 Genap,Teknik Informatika,TIF,RAS1,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,RCW,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TIF,RCW,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TIF,RCW,Penyampaian Materi,Positif,9
+2025 Genap,Teknik Informatika,TIF,RCW,Ucapan dan Doa,Positif,5
+2025 Genap,Teknik Informatika,TIF,RSP,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,RSP,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,RSP,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TIF,RSP,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TIF,RSP,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TIF,RYH,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,RYH,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,RYH,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TIF,RYH,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,RYH,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TIF,SA1,Kesan Umum,Positif,4
+2025 Genap,Teknik Informatika,TIF,SA1,Pengelolaan Perkuliahan,Negatif,7
+2025 Genap,Teknik Informatika,TIF,SA1,Pengelolaan Perkuliahan,Positif,10
+2025 Genap,Teknik Informatika,TIF,SA1,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,SA1,Penyampaian Materi,Positif,10
+2025 Genap,Teknik Informatika,TIF,SA1,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TIF,TIR,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TIF,TIR,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TIF,TIR,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TIF,TIR,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,WY,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TIF,WY,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,WY,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TIF,WY,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TIF,WY,Ucapan dan Doa,Positif,10
+2025 Genap,Teknik Informatika,TIF,X2,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TIF,X2,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TIF,X2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TIF,X2,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TIF,X2,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TIF,X2,Ucapan dan Doa,Positif,6
+2025 Genap,Teknik Informatika,TIF,YAS,Kesan Umum,Positif,10
+2025 Genap,Teknik Informatika,TIF,YAS,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TIF,YAS,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Teknik Informatika,TIF,YAS,Penyampaian Materi,Negatif,2
+2025 Genap,Teknik Informatika,TIF,YAS,Penyampaian Materi,Positif,9
+2025 Genap,Teknik Informatika,TIF,YAS,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TKOM,AA1,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TKOM,AA1,Pengelolaan Perkuliahan,Negatif,6
+2025 Genap,Teknik Informatika,TKOM,AA1,Pengelolaan Perkuliahan,Positif,10
+2025 Genap,Teknik Informatika,TKOM,AA1,Penyampaian Materi,Negatif,2
+2025 Genap,Teknik Informatika,TKOM,AA1,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,AB,Kesan Umum,Positif,4
+2025 Genap,Teknik Informatika,TKOM,AB,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,AB,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TKOM,AB,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,AHB,Kesan Umum,Positif,4
+2025 Genap,Teknik Informatika,TKOM,AHB,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,AHB,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TKOM,AK,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TKOM,AK,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TKOM,AK,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Teknik Informatika,TKOM,AK,Penyampaian Materi,Positif,5
+2025 Genap,Teknik Informatika,TKOM,ARA,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,ARA,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,ARA,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,ARA,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TKOM,AS3,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TKOM,AS3,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,AS3,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TKOM,AS3,Penyampaian Materi,Positif,4
+2025 Genap,Teknik Informatika,TKOM,ASB,Kesan Umum,Positif,9
+2025 Genap,Teknik Informatika,TKOM,ASB,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,ASB,Penyampaian Materi,Positif,9
+2025 Genap,Teknik Informatika,TKOM,ASB,Ucapan dan Doa,Positif,7
+2025 Genap,Teknik Informatika,TKOM,AWW,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,AWW,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TKOM,AWW,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TKOM,BHP,Kesan Umum,Positif,11
+2025 Genap,Teknik Informatika,TKOM,BHP,Pengelolaan Perkuliahan,Negatif,6
+2025 Genap,Teknik Informatika,TKOM,BHP,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Teknik Informatika,TKOM,BHP,Penyampaian Materi,Positif,10
+2025 Genap,Teknik Informatika,TKOM,BHP,Ucapan dan Doa,Positif,5
+2025 Genap,Teknik Informatika,TKOM,ERW,Kesan Umum,Positif,15
+2025 Genap,Teknik Informatika,TKOM,ERW,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TKOM,ERW,Pengelolaan Perkuliahan,Positif,9
+2025 Genap,Teknik Informatika,TKOM,ERW,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,ERW,Penyampaian Materi,Positif,14
+2025 Genap,Teknik Informatika,TKOM,ERW,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TKOM,ES1,Kesan Umum,Positif,8
+2025 Genap,Teknik Informatika,TKOM,ES1,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,ES1,Pengelolaan Perkuliahan,Positif,7
+2025 Genap,Teknik Informatika,TKOM,ES1,Penyampaian Materi,Positif,5
+2025 Genap,Teknik Informatika,TKOM,ES2,Kesan Umum,Positif,8
+2025 Genap,Teknik Informatika,TKOM,ES2,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TKOM,ES2,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TKOM,ES2,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,ES2,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TKOM,ES2,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TKOM,ESP,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TKOM,ESP,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TKOM,ESP,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TKOM,GES,Kesan Umum,Positif,4
+2025 Genap,Teknik Informatika,TKOM,GES,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TKOM,GES,Penyampaian Materi,Positif,5
+2025 Genap,Teknik Informatika,TKOM,GES,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TKOM,HN,Kesan Umum,Positif,7
+2025 Genap,Teknik Informatika,TKOM,HN,Pengelolaan Perkuliahan,Negatif,12
+2025 Genap,Teknik Informatika,TKOM,HN,Pengelolaan Perkuliahan,Positif,25
+2025 Genap,Teknik Informatika,TKOM,HN,Penyampaian Materi,Negatif,4
+2025 Genap,Teknik Informatika,TKOM,HN,Penyampaian Materi,Positif,23
+2025 Genap,Teknik Informatika,TKOM,HS,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,HS,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,IT,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,IT,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TKOM,IT,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TKOM,KA,Kesan Umum,Positif,4
+2025 Genap,Teknik Informatika,TKOM,KA,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,KR,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TKOM,KR,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Teknik Informatika,TKOM,KR,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TKOM,LF,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TKOM,LF,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,MAH,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,MAH,Pengelolaan Perkuliahan,Negatif,8
+2025 Genap,Teknik Informatika,TKOM,MAH,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TKOM,MAH,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TKOM,MTA,Kesan Umum,Positif,8
+2025 Genap,Teknik Informatika,TKOM,MTA,Pengelolaan Perkuliahan,Positif,3
+2025 Genap,Teknik Informatika,TKOM,MTA,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,MTA,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TKOM,NH,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,NH,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TKOM,NH,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TKOM,NH,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,NH,Penyampaian Materi,Positif,4
+2025 Genap,Teknik Informatika,TKOM,NHS,Kesan Umum,Positif,16
+2025 Genap,Teknik Informatika,TKOM,NHS,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,NHS,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Teknik Informatika,TKOM,NHS,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,NHS,Penyampaian Materi,Positif,9
+2025 Genap,Teknik Informatika,TKOM,NHS,Ucapan dan Doa,Positif,4
+2025 Genap,Teknik Informatika,TKOM,NJ,Kesan Umum,Positif,10
+2025 Genap,Teknik Informatika,TKOM,NJ,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,NJ,Pengelolaan Perkuliahan,Positif,7
+2025 Genap,Teknik Informatika,TKOM,NJ,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TKOM,NS,Kesan Umum,Positif,3
+2025 Genap,Teknik Informatika,TKOM,NS,Pengelolaan Perkuliahan,Negatif,9
+2025 Genap,Teknik Informatika,TKOM,NS,Pengelolaan Perkuliahan,Positif,16
+2025 Genap,Teknik Informatika,TKOM,NS,Penyampaian Materi,Positif,10
+2025 Genap,Teknik Informatika,TKOM,PKW,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TKOM,PKW,Pengelolaan Perkuliahan,Positif,4
+2025 Genap,Teknik Informatika,TKOM,PKW,Penyampaian Materi,Positif,6
+2025 Genap,Teknik Informatika,TKOM,RAS1,Kesan Umum,Positif,6
+2025 Genap,Teknik Informatika,TKOM,RAS1,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,RAS1,Penyampaian Materi,Positif,4
+2025 Genap,Teknik Informatika,TKOM,RAS1,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TKOM,RMNH,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,RMNH,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TKOM,RMNH,Pengelolaan Perkuliahan,Positif,2
+2025 Genap,Teknik Informatika,TKOM,RMNH,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,RMNH,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TKOM,RP,Kesan Umum,Positif,9
+2025 Genap,Teknik Informatika,TKOM,RP,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,RP,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TKOM,RP,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,RP,Penyampaian Materi,Positif,11
+2025 Genap,Teknik Informatika,TKOM,RP,Ucapan dan Doa,Positif,5
+2025 Genap,Teknik Informatika,TKOM,RRMP,Kesan Umum,Positif,5
+2025 Genap,Teknik Informatika,TKOM,RRMP,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,RRMP,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,RRMP,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,RRMP,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,TKOM,RSP,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,RSP,Pengelolaan Perkuliahan,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,RSP,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,RSP,Penyampaian Materi,Negatif,1
+2025 Genap,Teknik Informatika,TKOM,RSP,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TKOM,RSP,Ucapan dan Doa,Positif,2
+2025 Genap,Teknik Informatika,TKOM,SA1,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,SA1,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TKOM,SA1,Pengelolaan Perkuliahan,Positif,5
+2025 Genap,Teknik Informatika,TKOM,SA1,Penyampaian Materi,Positif,7
+2025 Genap,Teknik Informatika,TKOM,SA2,Kesan Umum,Positif,2
+2025 Genap,Teknik Informatika,TKOM,SA2,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,SA2,Penyampaian Materi,Positif,4
+2025 Genap,Teknik Informatika,TKOM,SH,Kesan Umum,Positif,4
+2025 Genap,Teknik Informatika,TKOM,SH,Pengelolaan Perkuliahan,Negatif,3
+2025 Genap,Teknik Informatika,TKOM,SH,Pengelolaan Perkuliahan,Positif,7
+2025 Genap,Teknik Informatika,TKOM,SH,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,SRA,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TKOM,SRA,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,SRA,Penyampaian Materi,Positif,3
+2025 Genap,Teknik Informatika,TKOM,SRA,Ucapan dan Doa,Positif,3
+2025 Genap,Teknik Informatika,TKOM,TNF,Kesan Umum,Positif,1
+2025 Genap,Teknik Informatika,TKOM,TNF,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,TNF,Penyampaian Materi,Positif,1
+2025 Genap,Teknik Informatika,TKOM,TNF,Ucapan dan Doa,Positif,1
+2025 Genap,Teknik Informatika,TKOM,WK,Kesan Umum,Positif,7
+2025 Genap,Teknik Informatika,TKOM,WK,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TKOM,WK,Pengelolaan Perkuliahan,Positif,6
+2025 Genap,Teknik Informatika,TKOM,WK,Penyampaian Materi,Positif,10
+2025 Genap,Teknik Informatika,TKOM,WK,Ucapan dan Doa,Positif,6
+2025 Genap,Teknik Informatika,TKOM,WY,Pengelolaan Perkuliahan,Negatif,2
+2025 Genap,Teknik Informatika,TKOM,WY,Pengelolaan Perkuliahan,Positif,1
+2025 Genap,Teknik Informatika,TKOM,WY,Penyampaian Materi,Positif,2
+2025 Genap,Teknik Informatika,TKOM,YAS,Kesan Umum,Positif,7
+2025 Genap,Teknik Informatika,TKOM,YAS,Pengelolaan Perkuliahan,Negatif,4
+2025 Genap,Teknik Informatika,TKOM,YAS,Pengelolaan Perkuliahan,Positif,8
+2025 Genap,Teknik Informatika,TKOM,YAS,Penyampaian Materi,Negatif,2
+2025 Genap,Teknik Informatika,TKOM,YAS,Penyampaian Materi,Positif,8
+2025 Genap,Teknik Informatika,TKOM,YAS,Ucapan dan Doa,Positif,1
