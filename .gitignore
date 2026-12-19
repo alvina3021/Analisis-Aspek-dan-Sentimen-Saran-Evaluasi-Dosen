@@ -1,5 +1,6 @@
-artefak/model_svm_multilabel.joblib
-artefak/label_binarizer.joblib
+artefak/*
+!artefak/model_svm_multilabel.joblib
+!artefak/label_binarizer.joblib
 __pycache__/
 *.py[cod]
 .venv/
